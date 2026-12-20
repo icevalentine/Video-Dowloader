@@ -73,3 +73,14 @@ http://127.0.0.1:5173
 - The current implementation returns a file after yt-dlp finishes; it does not yet show live download progress.
 - `--merge-output-format mp4` requests an MP4 container when streams are merged. It does not guarantee H.264 video in every case.
 - Use the app only for content you are authorized to download and in compliance with the platform's terms.
+
+## Video-Dowloader
+
+pip install -U yt-dlp 
+
+hoặc 
+
+winget install yt-dlp.yt-dlp
+
+yt-dlp -f "bv*[vcodec^=avc1]+ba[acodec^=mp4a]/b[ext=mp4]" --merge-output-format mp4 "YOUTUBE_URL"
+
