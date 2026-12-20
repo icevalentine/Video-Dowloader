@@ -26,6 +26,8 @@ export default function App() {
     try {
       const response = await fetch(`${API_BASE}/api/info`, {
         method: "POST",
+		mode: "cors",
+		targetAddressSpace: "loopback",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ url: url.trim() })
       });
@@ -48,6 +50,8 @@ export default function App() {
     try {
       const response = await fetch(`${API_BASE}/api/download`, {
         method: "POST",
+		mode: "cors",
+		targetAddressSpace: "loopback",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ url: url.trim(), quality })
       });
